@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Star World Media — MCN Livestream &amp; Idol Live</title>
+<meta name="description" content="Star World Media vận hành các nhóm idol livestream trên TikTok: đào tạo bài bản, ê-kíp đồng hành, kết nối thương hiệu.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta name="theme-color" content="#0c0a0b">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@500;700&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+<noscript><style>.preloader{display:none}</style></noscript>
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <img class="pre-logo" src="assets/logo-light.png" alt="">
+  <div class="pre-count"><span id="preCount">0</span>%</div>
+  <div class="pre-bar"><i id="preFill"></i></div>
+</div>
+
+<!-- ============ CON TRỎ TÙY CHỈNH ============ -->
+<div class="cur-dot" id="curDot"></div>
+<div class="cur-ring" id="curRing"></div>
+
+<!-- ============ THANH TIẾN TRÌNH CUỘN ============ -->
+<div class="progress"><i id="progressBar"></i></div>
+
+<!-- ============ HEADER ============ -->
+<header class="topbar" id="topbar">
+  <a href="#top" class="logo" aria-label="Star World Media — về đầu trang">
+    <img src="assets/logo-light.png" alt="Star World Media" width="140" height="45">
+  </a>
+  <nav class="menu" id="menu" aria-label="Điều hướng chính">
+    <a href="#gioi-thieu">Giới thiệu</a>
+    <a href="#dich-vu">Dịch vụ</a>
+    <a href="#he-sinh-thai">Hệ sinh thái</a>
+    <a href="#cac-nhom">Các nhóm</a>
+    <a href="#tuyen-dung">Tuyển dụng</a>
+    <a href="#lien-he" class="btn btn-sm magnetic">Liên hệ</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <!-- Video nền: bỏ file vào assets/hero.mp4 rồi bỏ comment dòng dưới -->
+    <!-- <video class="hero-video" src="assets/hero.mp4" autoplay muted loop playsinline poster="assets/hero.jpg"></video> -->
+    <div class="aurora"></div>
+    <canvas id="particles" aria-hidden="true"></canvas>
+    <div class="hero-inner shell">
+      <p class="live-badge"><i class="live-dot"></i> LIVE · MCN Livestream</p>
+      <h1 class="hero-title">Nơi tài năng<br><em>toả sáng trên sóng</em></h1>
+      <p class="hero-sub">Star World Media vận hành các nhóm idol livestream trên TikTok: đào tạo bài bản, ê-kíp đồng hành và kết nối thương hiệu.</p>
+      <div class="hero-cta">
+        <a href="#tuyen-dung" class="btn magnetic">Ứng tuyển ngay →</a>
+        <a href="#cac-nhom" class="btn btn-ghost magnetic">Xem các nhóm</a>
+      </div>
+    </div>
+    <div class="scroll-hint">CUỘN XUỐNG ↓</div>
+  </section>
+
+  <!-- ============ 01 GIỚI THIỆU ============ -->
+  <section id="gioi-thieu">
+    <div class="shell">
+      <header class="sec-head reveal">
+        <span class="sec-num">01</span>
+        <h2>Giới thiệu</h2>
+        <p class="lead">Star World Media là đơn vị vận hành nhóm idol livestream tại Hà Nội. Mỗi buổi lên sóng đều có quy trình, có ê-kíp và có đo lường phía sau.</p>
+      </header>
+      <div class="grid-3">
+        <article class="card glow reveal"><span class="card-n">01</span><h3>Vận hành livestream</h3><p>Ê-kíp trực ca, kịch bản và kỹ thuật sân khấu làm việc theo một quy trình khép kín, để mỗi buổi live ổn định và chuyên nghiệp.</p></article>
+        <article class="card glow reveal"><span class="card-n">02</span><h3>Đào tạo idol</h3><p>Idol được huấn luyện về kỹ năng tương tác, dựng hình tượng và giữ vững tâm lý trên sóng. Không tuyển xong rồi để tự bơi.</p></article>
+        <article class="card glow reveal"><span class="card-n">03</span><h3>Kết nối thương hiệu</h3><p>Nhãn hàng chọn idol phù hợp cho chiến dịch. Star World lo phần sản xuất, vận hành và báo cáo kết quả.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 02 DỊCH VỤ ============ -->
+  <section id="dich-vu" class="band">
+    <div class="shell">
+      <header class="sec-head reveal">
+        <span class="sec-num">02</span>
+        <h2>Dịch vụ</h2>
+        <p class="lead">Từ xuất hiện cùng idol đến bán hàng trực tiếp trên sóng. Mỗi chiến dịch đều có kịch bản, người vận hành và số liệu theo dõi.</p>
+      </header>
+      <div class="grid-3">
+        <article class="card glow reveal"><h3>Booking &amp; Sự kiện</h3><p>Chọn idol phù hợp cho sự kiện, quảng cáo hoặc chiến dịch truyền thông. Star World phụ trách sản xuất và báo cáo.</p>
+          <div class="stat"><b class="txt">Trọn gói</b><small>sản xuất &amp; báo cáo</small></div></article>
+        <article class="card glow reveal"><h3>Live Commerce</h3><p>Idol giới thiệu sản phẩm trực tiếp trên sóng, giải trí và bán hàng trong cùng một buổi live.</p>
+          <div class="stat"><b class="txt">Trực tiếp</b><small>kịch bản &amp; vận hành</small></div></article>
+        <article class="card glow reveal"><h3>Quản lý Talent</h3><p>Lên lịch, dựng nội dung, phân tích hiệu suất và phát triển hình ảnh cá nhân cho talent.</p>
+          <div class="stat"><b class="txt">Dài hạn</b><small>lộ trình phát triển</small></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>MCN Livestream ♦ Idol Live ♦ Live Commerce ♦ Talent Management ♦ Star World Media ♦ </span>
+      <span>MCN Livestream ♦ Idol Live ♦ Live Commerce ♦ Talent Management ♦ Star World Media ♦ </span>
+    </div>
+  </div>
+
+  <!-- ============ 03 HỆ SINH THÁI (cuộn ngang) ============ -->
+  <section id="he-sinh-thai" class="hscroll">
+    <div class="hscroll-head shell">
+      <span class="sec-num">03</span>
+      <h2>Hệ sinh thái</h2>
+    </div>
+    <div class="hscroll-track" id="hTrack">
+      <article class="panel glow"><span class="card-n">01</span><h3>Tuyển chọn</h3><p>Tuyển qua video, phỏng vấn trực tuyến và buổi live thử để tìm người có cá tính.</p></article>
+      <article class="panel glow"><span class="card-n">02</span><h3>Huấn luyện</h3><p>Rèn kỹ năng live, giao tiếp với khán giả, xây dựng hình tượng và xử lý tình huống.</p></article>
+      <article class="panel glow"><span class="card-n">03</span><h3>Sân khấu live</h3><p>Studio, ánh sáng và ê-kíp trực ca sẵn sàng để idol lên sóng.</p></article>
+      <article class="panel glow"><span class="card-n">04</span><h3>Kết nối thương hiệu</h3><p>Đưa idol đến với nhãn hàng qua booking, live commerce và nội dung sáng tạo.</p></article>
+      <article class="panel glow"><span class="card-n">05</span><h3>Phân tích dữ liệu</h3><p>Theo dõi lượt xem, tương tác và tăng trưởng để cải thiện từng buổi live.</p></article>
+      <article class="panel glow"><span class="card-n">06</span><h3>Cộng đồng fan</h3><p>Xây dựng cộng đồng người xem gắn bó qua sự kiện, tương tác và nội dung riêng.</p></article>
+    </div>
+  </section>
+
+  <!-- ============ 04 TẦM NHÌN ============ -->
+  <section id="tam-nhin">
+    <div class="shell">
+      <header class="sec-head reveal">
+        <span class="sec-num">04</span>
+        <h2>Tầm nhìn</h2>
+        <p class="lead">Biến livestream thành một nghề có lộ trình, có đồng nghiệp và có sự tôn trọng dành cho người làm nghề.</p>
+      </header>
+      <div class="vision">
+        <div class="reveal"><h3>Làm nghề bài bản</h3><p>Hợp đồng rõ ràng, lịch làm việc cụ thể, thu nhập gắn với nỗ lực thực tế của từng người.</p></div>
+        <div class="reveal"><h3>Minh bạch từ đầu</h3><p>Quyền lợi và cách tính thu nhập được trao đổi rõ ràng trước khi hợp tác.</p></div>
+        <div class="reveal"><h3>Cùng nhau đi xa</h3><p>Doanh thu quay lại đầu tư cho studio, thiết bị và đào tạo, để mỗi lứa idol sau tốt hơn lứa trước.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 CÁC NHÓM (TikTok) ============ -->
+  <section id="cac-nhom" class="band">
+    <div class="shell">
+      <header class="sec-head reveal">
+        <span class="sec-num">05</span>
+        <h2>Các nhóm trực thuộc</h2>
+        <p class="lead">Theo dõi các kênh TikTok chính thức của Star World Media và các nhóm idol.</p>
+      </header>
+      <div class="grid-3">
+        <a class="card glow reveal link-card" href="https://www.tiktok.com/@starworldmedia.com" target="_blank" rel="noopener noreferrer">
+          <span class="card-n">KÊNH CHÍNH</span><h3>Star World Media</h3><p>Kênh chính thức của công ty.</p>
+          <span class="handle">@starworldmedia.com ↗</span></a>
+        <a class="card glow reveal link-card" href="https://www.tiktok.com/@star.world.010" target="_blank" rel="noopener noreferrer">
+          <span class="card-n">NHÓM 010</span><h3>Star World 010</h3><p>Nhóm idol livestream trực thuộc Star World Media.</p>
+          <span class="handle">@star.world.010 ↗</span></a>
+        <a class="card glow reveal link-card" href="https://www.tiktok.com/@star.world.003" target="_blank" rel="noopener noreferrer">
+          <span class="card-n">NHÓM 003</span><h3>Star World 003</h3><p>Nhóm idol livestream trực thuộc Star World Media.</p>
+          <span class="handle">@star.world.003 ↗</span></a>
+      </div>
+      <p class="count-line reveal"><b data-count="3">0</b> kênh TikTok chính thức đang hoạt động</p>
+    </div>
+  </section>
+
+  <!-- ============ 06 ĐỘI NGŨ ============ -->
+  <section id="doi-ngu">
+    <div class="shell">
+      <header class="sec-head reveal">
+        <span class="sec-num">06</span>
+        <h2>Đội ngũ</h2>
+        <p class="lead">Một buổi phát sóng trơn tru là kết quả của nhiều bộ phận phối hợp với nhau.</p>
+      </header>
+      <div class="dept-grid">
+        <div class="card glow reveal"><h3>Điều phối &amp; ca trực</h3><p>Sắp xếp lịch live, điều phối idol và xử lý tình huống trong ca.</p></div>
+        <div class="card glow reveal"><h3>Nội dung &amp; kịch bản</h3><p>Lên ý tưởng và kịch bản cho các buổi live, chiến dịch.</p></div>
+        <div class="card glow reveal"><h3>Kỹ thuật sân khấu</h3><p>Ánh sáng, âm thanh và kỹ thuật phát sóng.</p></div>
+        <div class="card glow reveal"><h3>Hậu kỳ &amp; thiết kế</h3><p>Dựng video, thiết kế hình ảnh và đồ hoạ chuyển động.</p></div>
+        <div class="card glow reveal"><h3>Kinh doanh &amp; thương hiệu</h3><p>Làm việc với nhãn hàng, nhận booking và theo dõi kết quả.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 07 TUYỂN DỤNG ============ -->
+  <section id="tuyen-dung" class="band">
+    <div class="shell">
+      <header class="sec-head reveal">
+        <span class="sec-num">07</span>
+        <h2>Tuyển dụng</h2>
+        <p class="lead">Hai con đường để bắt đầu cùng Star World Media.</p>
+      </header>
+      <div class="grid-2">
+        <article class="card glow reveal"><span class="card-n">TRÊN SÂN KHẤU</span><h3>Trở thành Idol</h3>
+          <p>Không cần kinh nghiệm livestream. Cần sự kiên trì, tinh thần học hỏi và một cá tính riêng. Idol mới sẽ được đào tạo trước khi lên sóng.</p>
+          <a class="btn magnetic" href="https://www.tiktok.com/@starworldmedia.com" target="_blank" rel="noopener noreferrer">Nhắn qua TikTok →</a></article>
+        <article class="card glow reveal"><span class="card-n">HẬU TRƯỜNG</span><h3>Đội ngũ vận hành</h3>
+          <p>Điều phối, nội dung, kỹ thuật, hậu kỳ, kinh doanh. Những người đứng sau mỗi buổi live.</p>
+          <a class="btn btn-ghost magnetic" href="https://www.tiktok.com/@starworldmedia.com" target="_blank" rel="noopener noreferrer">Nhắn qua TikTok →</a></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LIÊN HỆ / CTA ============ -->
+  <section id="lien-he" class="cta">
+    <div class="shell reveal">
+      <h2>Cùng toả sáng với Star World</h2>
+      <p class="lead">Theo dõi, nhắn tin hoặc hợp tác với chúng tôi qua kênh TikTok chính thức.</p>
+      <a href="https://www.tiktok.com/@starworldmedia.com" target="_blank" rel="noopener noreferrer" class="btn magnetic">@starworldmedia.com ↗</a>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="shell foot">
+    <div class="foot-brand">
+      <img src="assets/logo-light.png" alt="Star World Media" width="140" height="45">
+      <address>
+        <strong>CÔNG TY TNHH STAR WORLD MEDIA</strong><br>
+        MST: 0111348963<br>
+        Số 1 Ngõ 34/4 Nguyên Hồng, Đường Láng Hạ, Phường Láng, Thành phố Hà Nội, Việt Nam
+      </address>
+    </div>
+    <nav class="foot-links" aria-label="Mạng xã hội">
+      <a href="https://www.tiktok.com/@starworldmedia.com" target="_blank" rel="noopener noreferrer">TikTok · Star World Media</a>
+      <a href="https://www.tiktok.com/@star.world.010" target="_blank" rel="noopener noreferrer">TikTok · Star World 010</a>
+      <a href="https://www.tiktok.com/@star.world.003" target="_blank" rel="noopener noreferrer">TikTok · Star World 003</a>
+    </nav>
+  </div>
+  <div class="shell foot-copy"><small>© 2026 Công ty TNHH Star World Media</small></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
